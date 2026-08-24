@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>House of Longevity · The Site Study · Landing page wireframe · 23 August 2026</title>
+<style>
+:root{
+  --bone:#FCF8F5;--charcoal:#221E19;--ink-2:#4A423A;--ink-3:#6B6259;
+  --gold:#B08A4C;--deepgold:#8A6A33;
+  --rule:rgba(34,30,25,.16);--rule-soft:rgba(34,30,25,.09);--frame:rgba(34,30,25,.34);
+  --serif:"Cormorant Garamond","Canela","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Archivo","Söhne","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --z:.92;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bone)}
+body{color:var(--charcoal);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased;padding:56px 48px 80px;min-width:1180px}
+q.line{quotes:none}q.line::before,q.line::after{content:none}
+ol,ul{list-style:none}
+
+/* page furniture */
+.eyebrow{font-size:10.5px;font-weight:600;letter-spacing:.2em;color:var(--deepgold)}
+.head .lede{font-family:var(--serif);font-size:27px;line-height:1.3;color:var(--ink-2);margin-top:16px;max-width:720px}
+.head{padding-bottom:40px;border-bottom:1px solid var(--rule);margin-bottom:64px}
+.grid{display:grid;grid-template-columns:repeat(4,max-content);justify-content:space-between;row-gap:72px;align-items:start}
+@media (max-width:1500px){.grid{grid-template-columns:repeat(3,max-content)}}
+figcaption,.vh{display:flex;align-items:baseline;gap:10px;height:34px}
+figcaption .n{font-family:var(--serif);font-size:17px;color:var(--charcoal);font-variant-numeric:lining-nums tabular-nums}
+figcaption .l,.vh{font-size:10.5px;letter-spacing:.08em;color:var(--ink-3);font-weight:500}
+
+/* the phone */
+.phone{width:360px;height:720px;border:1px solid var(--frame);background:var(--bone);padding:30px 28px 28px;display:flex;flex-direction:column;zoom:var(--z)}
+.lockup{font-size:10px;letter-spacing:.03em;color:var(--ink-3);white-space:nowrap}
+.lockup .mark{font-family:var(--serif);font-size:11.5px;letter-spacing:.22em;color:var(--charcoal);font-weight:500}
+.thread{width:22px;height:1px;background:var(--gold);opacity:.65;margin-top:10px}
+.h{font-family:var(--serif);font-weight:400;font-size:38px;line-height:1.08;letter-spacing:-.005em;color:var(--charcoal)}
+.h2{font-family:var(--serif);font-weight:400;font-size:27px;line-height:1.15;color:var(--charcoal)}
+.plat{font-size:13px;line-height:1.5;color:var(--ink-2);margin-top:18px}
+.btn{display:block;width:100%;height:46px;line-height:46px;text-align:center;background:var(--charcoal);color:var(--bone);font-size:12.5px;font-weight:500;letter-spacing:.02em}
+.btn.ghost{background:none;border:1px solid var(--frame);color:var(--charcoal);margin-top:10px}
+.framing{font-size:11.5px;line-height:1.55;color:var(--ink-3);margin-top:auto}
+.body{font-size:12.5px;line-height:1.55;color:var(--ink-2);margin-top:16px}
+.ph{border:1px dashed rgba(34,30,25,.42);padding:20px 18px;font-size:11.5px;line-height:1.55;color:var(--ink-3)}
+.tok{border:1px dashed rgba(34,30,25,.42);padding:0 4px;color:var(--deepgold)}
+
+/* questions */
+.prog{display:flex;align-items:center;gap:14px}
+.track{flex:1;height:1px;background:var(--rule);position:relative}
+.track i{position:absolute;left:0;top:-1px;height:3px;background:var(--charcoal);display:block}
+.pn{font-size:9.5px;font-weight:600;letter-spacing:.18em;color:var(--deepgold);text-transform:uppercase;font-variant-numeric:tabular-nums}
+.stem{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.18;margin-top:44px;color:var(--charcoal)}
+.opts{margin-top:26px;border-top:1px solid var(--rule)}
+.opts li{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:12.5px;line-height:1.4;color:var(--charcoal)}
+.r{flex:none;width:13px;height:13px;border:1px solid var(--frame);border-radius:50%;margin-top:2px}
+.r.b{border-radius:0}
+.g{font-size:9.5px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--deepgold);margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{display:inline-block;border:1px solid var(--frame);padding:6px 11px;font-size:12px;line-height:1.3;color:var(--charcoal)}
+.opt{margin-top:20px}
+.opt .g{margin-top:0}
+.stem.s{font-size:17px;margin-top:6px;line-height:1.25}
+.opts.tight{margin-top:10px}
+.opts.tight li{padding:6px 0;font-size:11.5px;line-height:1.35}
+.ta{height:54px;border:1px solid var(--frame);margin-top:12px}
+
+/* the variants column beside frame 01 */
+.variants{width:360px;zoom:var(--z)}
+.variants li{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid var(--rule-soft);font-family:var(--serif);font-size:19px;line-height:1.25;color:var(--charcoal)}
+.variants li:first-child{border-top:1px solid var(--rule)}
+.cn{font-family:var(--sans);font-size:9.5px;letter-spacing:.18em;color:var(--deepgold);font-weight:600;padding-top:6px;min-width:22px;font-variant-numeric:tabular-nums}
+
+/* what the page must not do */
+.rules{margin-top:96px;padding-top:40px;border-top:1px solid var(--rule)}
+.rl{display:grid;grid-template-columns:repeat(4,1fr);column-gap:40px;margin-top:28px}
+.rl li{border-top:1px solid var(--rule);padding-top:16px}
+.rl p{font-size:12.5px;line-height:1.55;color:var(--ink-2);margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="head">
+  <p class="eyebrow">THE SITE STUDY · /study wireframe · 23 August 2026 · frames 01 to 14</p>
+  <p class="lede">Low fidelity. Copy verbatim from the 18 August specification or marked as a placeholder.</p>
+</header>
+
+<main class="grid">
+
+  <!-- 01 -->
+  <figure>
+    <figcaption><span class="n">01</span><span class="l">Entry page</span></figcaption>
+    <div class="phone">
+      <p class="lockup"><q class="line"><span class="mark">THE SITE STUDY</span> · Mining and peptides</q></p>
+      <div class="thread"></div>
+      <h1 class="h" style="margin-top:190px"><q class="line">Nobody has ever asked you. <br>We are.</q></h1>
+      <p class="plat"><q class="line">Seven questions. Anonymous. About a minute.</q></p>
+      <p class="btn" style="margin-top:28px"><q class="line">Start the study</q></p>
+      <p class="framing"><q class="line">We are building something for people on these sites and we would rather ask than guess. House of Longevity is an Australian clinic. Nothing you answer is attached to your name.</q></p>
+    </div>
+  </figure>
+
+  <aside class="variants">
+    <p class="vh">Matched headline variants, one per concept</p>
+    <ol>
+      <li><span class="cn">01</span><q class="line">Have you heard of peptides?</q></li>
+      <li><span class="cn">02</span><q class="line">Everyone has an opinion on peptides. Not many could explain one.</q></li>
+      <li><span class="cn">03</span><q class="line">Everything you know about this, you got from a bloke at the gym.</q></li>
+      <li><span class="cn">04</span><q class="line">Peptides. The thing nobody discusses at work.</q></li>
+      <li><span class="cn">05</span><q class="line">Nobody has ever asked you. We are.</q></li>
+      <li><span class="cn">06</span><q class="line">Peptides. Seven questions. Anonymous.</q></li>
+    </ol>
+  </aside>
+
+  <!-- 02 -->
+  <figure>
+    <figcaption><span class="n">02</span><span class="l">Q1</span></figcaption>
+    <div class="phone">
+      <div class="prog"><span class="track"><i style="width:14.3%"></i></span><span class="pn">1 of 7</span></div>
+      <h2 class="stem"><q class="line">Have you heard of peptides?</q></h2>
+      <ul class="opts">
+        <li><i class="r"></i><q class="line">Yes, I know them well</q></li>
+        <li><i class="r"></i><q class="line">I've heard of them but don't know much</q></li>
+        <li><i class="r"></i><q class="line">No, never heard of them</q></li>
+      </ul>
+    </div>
+  </figure>
+
+  <!-- 03 -->
+  <figure>
+    <figcaption><span class="n">03</span><span class="l">Q2</span></figcaption>
+    <div class="phone">
+      <div class="prog"><span class="track"><i style="width:28.6%"></i></span><span class="pn">2 of 7</span></div>
+      <h2 class="stem"><q class="line">Do you know what peptides actually do?</q></h2>
+      <ul class="opts">
+        <li><i class="r"></i><q class="line">Yes, I could explain how they work</q></li>
+        <li><i class="r"></i><q class="line">I have a rough idea</q></li>
+        <li><i class="r"></i><q class="line">I've heard of them but couldn't tell you what they do</q></li>
+        <li><i class="r"></i><q class="line">No, no idea</q></li>
+      </ul>
+    </div>
+  </figure>
+
+  <!-- 04 -->
+  <figure>
+    <figcaption><span class="n">04</span><span class="l">Q3</span></figcaption>
+    <div class="phone">
+      <div class="prog"><span class="track"><i style="width:42.9%"></i></span><span class="pn">3 of 7</span></div>
+      <h2 class="stem"><q class="line">Do you know someone who has taken peptides?</q></h2>
+      <ul class="opts">
+        <li><i class="r"></i><q class="line">Yes</q></li>
+        <li><i class="r"></i><q class="line">No</q></li>
+        <li><i class="r"></i><q class="line">Not sure</q></li>
+      </ul>
+    </div>
+  </figure>
+
+  <!-- 05 -->
+  <figure>
+    <figcaption><span class="n">05</span><span class="l">Q4 · more than one answer</span></figcaption>
+    <div class="phone">
+      <div class="prog"><span class="track"><i style="width:57.1%"></i></span><span class="pn">4 of 7</span></div>
+      <h2 class="stem"><q class="line">If you haven't taken them, what has stopped you?</q></h2>
+      <ul class="opts">
+        <li><i class="r b"></i><q class="line">I don't know who to get them from</q></li>
+        <li><i class="r b"></i><q class="line">I don't trust the sources I've seen</q></li>
+        <li><i class="r b"></i><q class="line">I wasn't sure they were legal</q></li>
+        <li><i class="r b"></i><q class="line">Safety concerns</q></li>
+        <li><i class="r b"></i><q class="line">Injecting and mixing it myself seems like a hassle</q></li>
+        <li><i class="r b"></i><q class="line">Cost</q></li>
+        <li><i class="r b"></i><q class="line">I don't know enough about them</q></li>
+        <li><i class="r b"></i><q class="line">Nothing has stopped me, I've taken them</q></li>
+        <li><i class="r b"></i><q class="line">Just haven't got around to it</q></li>
+      </ul>
+    </div>
+  </figure>
+
+  <!-- 06 -->
+  <figure>
+    <figcaption><span class="n">06</span><span class="l">Q5 · the trust question</span></figcaption>
+    <div class="phone">
+      <div class="prog"><span class="track"><i style="width:71.4%"></i></span><span class="pn">5 of 7</span></div>
+      <h2 class="stem"><q class="line">If peptides were prescribed by an Australian doctor and compounded by an Australian pharmacy, would you consider using them?</q></h2>
+      <ul class="opts">
+        <li><i class="r"></i><q class="line">Definitely</q></li>
+        <li><i class="r"></i><q class="line">Probably</q></li>
+        <li><i class="r"></i><q class="line">Maybe</q></li>
+        <li><i class="r"></i><q class="line">Probably Not</q></li>
+        <li><i class="r"></i><q class="line">No</q></li>
+      </ul>
+    </div>
+  </figure>
+
+  <!-- 07 -->
+  <figure>
+    <figcaption><span class="n">07</span><span class="l">Q6</span></figcaption>
+    <div class="phone">
+      <div class="prog"><span class="track"><i style="width:85.7%"></i></span><span class="pn">6 of 7</span></div>
+      <h2 class="stem"><q class="line">To feel like your best self, what monthly amount would you be comfortable spending on a doctor-led protocol?</q></h2>
+      <ul class="opts">
+        <li><i class="r"></i><q class="line">Under $300</q></li>
+        <li><i class="r"></i><q class="line">$300 to $399</q></li>
+        <li><i class="r"></i><q class="line">$400 to $499</q></li>
+        <li><i class="r"></i><q class="line">$500 to $599</q></li>
+        <li><i class="r"></i><q class="line">$600 to $699</q></li>
+        <li><i class="r"></i><q class="line">$700 to $799</q></li>
+        <li><i class="r"></i><q class="line">$800+</q></li>
+      </ul>
+    </div>
+  </figure>
+
+  <!-- 08 -->
+  <figure>
+    <figcaption><span class="n">08</span><span class="l">Q7 · age and off swing</span></figcaption>
+    <div class="phone">
+      <div class="prog"><span class="track"><i style="width:100%"></i></span><span class="pn">7 of 7</span></div>
+      <h2 class="stem"><q class="line">Last bit. How old are you, and where do you go when you're off?</q></h2>
+      <p class="g"><q class="line">Age</q></p>
+      <div class="chips">
+        <span class="chip"><q class="line">Under 30</q></span>
+        <span class="chip"><q class="line">30 to 39</q></span>
+        <span class="chip"><q class="line">40 to 49</q></span>
+        <span class="chip"><q class="line">50 to 59</q></span>
+        <span class="chip"><q class="line">60+</q></span>
+      </div>
+      <p class="g"><q class="line">Off swing</q></p>
+      <div class="chips">
+        <span class="chip"><q class="line">Perth</q></span>
+        <span class="chip"><q class="line">Regional WA</q></span>
+        <span class="chip"><q class="line">Queensland</q></span>
+        <span class="chip"><q class="line">New South Wales</q></span>
+        <span class="chip"><q class="line">South Australia</q></span>
+        <span class="chip"><q class="line">Northern Territory</q></span>
+        <span class="chip"><q class="line">I live locally, not fly in fly out</q></span>
+      </div>
+    </div>
+  </figure>
+
+  <!-- 09 -->
+  <figure>
+    <figcaption><span class="n">09</span><span class="l">Thank you</span></figcaption>
+    <div class="phone">
+      <p class="lockup"><q class="line"><span class="mark">THE SITE STUDY</span> · Mining and peptides</q></p>
+      <div class="thread"></div>
+      <div class="ph" style="margin-top:190px">[Placeholder. No thank-you copy exists in the specification. Says where the answers go and that nothing is attached to a name. Asks for nothing.]</div>
+    </div>
+  </figure>
+
+  <!-- 10 -->
+  <figure>
+    <figcaption><span class="n">10</span><span class="l">Invitation</span></figcaption>
+    <div class="phone">
+      <p class="lockup"><q class="line"><span class="mark">THE SITE STUDY</span> · Mining and peptides</q></p>
+      <div class="thread"></div>
+      <h2 class="h2" style="margin-top:56px"><q class="line">Fair enough to tell you what this is for.</q></h2>
+      <p class="body"><q class="line">House of Longevity opens this year. Australian doctors, an Australian compounding pharmacy, and a blood test before anything is prescribed.</q></p>
+      <p class="body"><q class="line">The first 1,000 places are going to people who work on these sites, before anyone else is offered one. A founding rate held for your first 12 months. A conversation with an Australian doctor rather than a salesperson.</q></p>
+      <p class="body"><q class="line">First in, first served. No application, no assessment.</q></p>
+      <div style="margin-top:44px">
+        <p class="btn"><q class="line">Put my name down</q></p>
+        <p class="btn ghost"><q class="line">Not right now</q></p>
+      </div>
+    </div>
+  </figure>
+
+  <!-- 11 -->
+  <figure>
+    <figcaption><span class="n">11</span><span class="l">Capture</span></figcaption>
+    <div class="phone">
+      <p class="lockup"><q class="line"><span class="mark">THE SITE STUDY</span> · Mining and peptides</q></p>
+      <div class="thread"></div>
+      <div style="margin-top:56px">
+        <p class="fl" style="font-size:11px;color:var(--ink-3)"><q class="line">Name</q></p>
+        <div style="height:38px;border-bottom:1px solid var(--frame);margin-bottom:22px"></div>
+        <p class="fl" style="font-size:11px;color:var(--ink-3)"><q class="line">Email</q></p>
+        <div style="height:38px;border-bottom:1px solid var(--frame);margin-bottom:22px"></div>
+        <p class="fl" style="font-size:11px;color:var(--ink-3)"><q class="line">Mobile</q></p>
+        <div style="height:38px;border-bottom:1px solid var(--frame);margin-bottom:22px"></div>
+        <p class="fl" style="font-size:11px;color:var(--ink-3)"><q class="line">When are you next home?</q></p>
+        <div style="height:38px;border-bottom:1px solid var(--frame);margin-bottom:22px"></div>
+      </div>
+      <p class="btn" style="margin-top:12px"><q class="line">Put my name down</q></p>
+    </div>
+  </figure>
+
+  <!-- 12 -->
+  <figure>
+    <figcaption><span class="n">12</span><span class="l">Confirmation</span></figcaption>
+    <div class="phone">
+      <p class="lockup"><q class="line"><span class="mark">THE SITE STUDY</span> · Mining and peptides</q></p>
+      <div class="thread"></div>
+      <h2 class="h2" style="margin-top:56px"><q class="line">Your name is down.</q></h2>
+      <p class="body"><q class="line">You are one of the first 1,000 from the mining community. We open in <span class="tok">[month]</span> and work through in the order names came in, so you will hear from us with a date, not a maybe.</q></p>
+      <p class="body"><q class="line">Nothing to pay and nothing to commit to until you have spoken to an Australian doctor.</q></p>
+    </div>
+  </figure>
+
+  <!-- 13 -->
+  <figure>
+    <figcaption><span class="n">13</span><span class="l">Not right now</span></figcaption>
+    <div class="phone">
+      <p class="lockup"><q class="line"><span class="mark">THE SITE STUDY</span> · Mining and peptides</q></p>
+      <div class="thread"></div>
+      <div class="ph" style="margin-top:190px">[Placeholder. No exit copy exists in the specification. A clean exit that asks for nothing at all.]</div>
+    </div>
+  </figure>
+
+  <!-- 14 -->
+  <figure>
+    <figcaption><span class="n">14</span><span class="l">Optional, past the line</span></figcaption>
+    <div class="phone">
+      <p class="lockup"><q class="line"><span class="mark">THE SITE STUDY</span> · Mining and peptides</q></p>
+      <div class="thread"></div>
+      <div class="opt" style="margin-top:28px">
+        <p class="g"><q class="line">Optional</q></p>
+        <h3 class="stem s"><q class="line">Where did you see this.</q></h3>
+        <ul class="opts tight">
+          <li><i class="r"></i><q class="line">A screen at my camp</q></li>
+          <li><i class="r"></i><q class="line">A mate told me</q></li>
+          <li><i class="r"></i><q class="line">I searched for it</q></li>
+          <li><i class="r"></i><q class="line">Somewhere else</q></li>
+        </ul>
+      </div>
+      <div class="opt">
+        <p class="g"><q class="line">Optional</q></p>
+        <h3 class="stem s"><q class="line">Seen any of these on the screens?</q></h3>
+        <ul class="opts tight">
+          <li><i class="r"></i><q class="line">Have you heard of peptides?</q></li>
+          <li><i class="r"></i><q class="line">Everyone has an opinion on peptides. Not many could explain one.</q></li>
+          <li><i class="r"></i><q class="line">Everything you know about this, you got from a bloke at the gym.</q></li>
+          <li><i class="r"></i><q class="line">Peptides. The thing nobody discusses at work.</q></li>
+          <li><i class="r"></i><q class="line">Nobody has ever asked you. We are.</q></li>
+          <li><i class="r"></i><q class="line">Peptides. Seven questions. Anonymous.</q></li>
+        </ul>
+      </div>
+      <div class="opt">
+        <p class="g"><q class="line">Optional</q></p>
+        <h3 class="stem s"><q class="line">Anything you reckon we should know?</q></h3>
+        <div class="ta"></div>
+      </div>
+    </div>
+  </figure>
+
+</main>
+
+<section class="rules">
+  <p class="eyebrow">What this page must not do</p>
+  <ol class="rl">
+    <li><span class="cn">01</span><p><q class="line">No navigation, no menu, no clinic homepage, no route anywhere except into the study.</q></p></li>
+    <li><span class="cn">02</span><p><q class="line">No explanation of peptides. No explanation of the product. No essay before question one. The curiosity is doing the work and every sentence of setup spends some of it.</q></p></li>
+    <li><span class="cn">03</span><p><q class="line">No Foundation Member content anywhere on the entry page. It appears after completion or not at all.</q></p></li>
+    <li><span class="cn">04</span><p><q class="line">Under 300KB, no video, no blocking web fonts. It has to load in a donga on throttled shared wifi.</q></p></li>
+  </ol>
+</section>
+
+</body>
+</html>
